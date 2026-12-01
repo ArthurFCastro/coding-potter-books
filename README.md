@@ -1,16 +1,82 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 📚 Catálogo de Livros Harry Potter
 
-Currently, two official plugins are available:
+Projeto desenvolvido com React para consultar e explorar os livros do universo Harry Potter, utilizando dados disponibilizados pela PotterAPI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Funcionalidades
 
-## React Compiler
+- Busca dos livros através da PotterAPI.
+- Exibição dos títulos e anos de publicação.
+- Visualização dos detalhes de cada livro.
+- Exibição de capa, descrição e número de páginas, quando disponíveis.
+- Rolagem automática até os detalhes do livro selecionado.
+- Botão para fechar os detalhes e voltar à lista.
+- Mensagens de carregamento e de erro.
+- Interface estilizada e responsiva.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tecnologias utilizadas
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- CSS
+- Vite
+- PotterAPI
+- Git e GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🌐 API utilizada
+
+[PotterAPI](https://potterapi-fedeperin.vercel.app/pt/books)
+
+Endpoint utilizado para buscar os livros:
+
+https://potterapi-fedeperin.vercel.app/pt/books
+
+## 🚀 Como executar o projeto
+
+1. Clone o repositório:
+
+   ```bash
+   git clone https://github.com/ArthurFCastro/coding-potter-books.git
+   ```
+
+2. Acesse a pasta do projeto:
+
+   ```bash
+   cd coding-potter-books
+   ```
+
+3. Instale as dependências:
+
+   ```bash
+   npm install
+   ```
+
+4. Inicie o servidor de desenvolvimento:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Abra no navegador o endereço indicado pelo Vite no terminal.
+
+## 📂 Estrutura do projeto
+
+```text
+coding-potter-books/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 🎯 Objetivo
+
+Desenvolver uma aplicação web utilizando React, praticando componentes, estados, eventos, consumo de API, renderização de listas e apresentação condicional de informações.
+
+---
+Arthur Felipe Castro
+Projeto desenvolvido para fins acadêmicos.
