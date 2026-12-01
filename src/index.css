@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Crimson+Text:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Crimson Text', serif;
+  color: #f5e8c8;
+  background:
+    radial-gradient(ellipse at top, #332416 0%, #17120d 55%, #0c0907 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Cinzel', serif;
+  color: #e2bd70;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 20px rgba(226, 189, 112, 0.2);
+}
+
+main > p {
+  color: #c9b99a;
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+button {
+  font-family: 'Crimson Text', serif;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+main > button {
+  background: linear-gradient(135deg, #c8a45c, #e4c781);
+  color: #21170b;
+  border: 1px solid #e9ce8c;
+  border-radius: 8px;
+  padding: 13px 28px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  box-shadow: 0 4px 20px rgba(199, 164, 92, 0.15);
+}
+
+main > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(199, 164, 92, 0.3);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 35px auto;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+li button {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  color: #f0dfbd;
+  border: 1px solid rgba(211, 177, 107, 0.2);
+  border-radius: 10px;
+  padding: 18px 20px;
+  text-align: left;
+  font-size: 1.2rem;
+}
+
+li button:hover {
+  background: rgba(202, 164, 92, 0.12);
+  border-color: #c8a45c;
+  transform: translateX(4px);
+  color: #e4c781;
+}
+
+section {
+  max-width: 650px;
+  margin: 40px auto 0;
+  padding: 30px;
+  background: linear-gradient(145deg, #2b2117, #1b140e);
+  border: 1px solid rgba(226, 189, 112, 0.35);
+  border-radius: 18px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+  animation: appear 0.35s ease;
+}
+
+section h2 {
+  font-family: 'Cinzel', serif;
+  color: #e2bd70;
+  font-size: 1.8rem;
+  margin-top: 0;
+}
+
+section p {
+  color: #ddcfb3;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+section img {
+  display: block;
+  max-width: 100%;
+  width: 220px;
+  height: auto;
+  margin: 25px auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+section button {
+  margin-top: 15px;
+  background: transparent;
+  color: #e2bd70;
+  border: 1px solid #c8a45c;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+}
+
+section button:hover {
+  background: #c8a45c;
+  color: #21170b;
+}
+
+main > p:has(+ ul) {
+  color: #e2bd70;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 40px 16px;
+  }
+
+  section {
+    padding: 22px 18px;
+  }
+
+  li button {
+    padding: 15px;
+    font-size: 1.05rem;
+  }
+  .details-card {
+  text-align: left;
+}
+
+.details-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  margin-top: 25px;
+}
+
+.details-cover {
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.details-text {
+  flex: 1;
+}
+
+.book-year {
+  color: #e2bd70;
+}
+
+.book-description {
+  text-align: justify;
+}
+
+.book-pages {
+  color: #e2bd70;
+}
+
+.close-details {
+  display: block;
+  margin: 25px auto 0;
+}
+
+@media (max-width: 600px) {
+  .details-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .details-text {
+    width: 100%;
+  }
+}
+}
